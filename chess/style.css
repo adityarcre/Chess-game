@@ -1,0 +1,151 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #f0f0f0;
+}
+
+/* MAIN LAYOUT */
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* BOARD CENTER */
+.board-wrapper {
+  border: 4px solid black;
+}
+
+/* BOARD GRID */
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  grid-template-rows: repeat(8, 70px);
+}
+
+/* CELLS */
+.cell {
+  width: 70px;
+  height: 70px;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* COLORS */
+.white {
+  background-color: #f0d9b5;
+}
+
+.black {
+  background-color: #b58863;
+}
+
+/* SELECTED PIECE */
+.selected {
+  background-color: gray !important;
+}
+
+/* CAPTURE BOXES */
+.captured-box {
+  width: 150px;
+}
+
+#white-captured,
+#black-captured {
+  min-height: 80px;
+  border: 2px solid black;
+  padding: 10px;
+  font-size: 30px;
+  background: white;
+}body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #f0f0f0;
+}
+
+/* LAYOUT */
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* BOARD */
+.board-wrapper {
+  border: 4px solid black;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  grid-template-rows: repeat(8, 70px);
+}
+
+/* CELLS */
+.cell {
+  width: 70px;
+  height: 70px;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+/* COLORS */
+.white {
+  background-color: #f0d9b5;
+}
+
+.black {
+  background-color: #b58863;
+}
+
+/* SELECTED */
+.selected {
+  background-color: gray !important;
+}
+
+/* COORDINATES */
+.coord-number {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.coord-letter {
+  position: absolute;
+  bottom: 3px;
+  right: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* CAPTURE BOX */
+.captured-box {
+  width: 150px;
+}
+
+#white-captured,
+#black-captured {
+  min-height: 80px;
+  border: 2px solid black;
+  padding: 10px;
+  font-size: 28px;
+  background: white;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+}
